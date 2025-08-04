@@ -1,0 +1,94 @@
+.All-trip {
+    background-color: #99BDBC;
+    padding-top: 1%;
+    margin-bottom: -5%;
+    padding-bottom: 2%;
+}
+/* Adventure.css */
+
+.overview {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px;
+  }
+  
+  .overview-title {
+    text-align: center; /* Center the title */
+    color: #3f778c;
+    margin-bottom: 20px;
+  }
+  
+  .overview-content {
+    display: flex; /* Use Flexbox to create columns */
+    justify-content: space-between;
+    gap: 20px;
+  }
+  
+  .overview-column {
+    flex: 1;
+    background-color: #3f778c; /* Add a background color for the columns */
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  }
+  .overview-column2 {
+    flex: 1;
+    background-color: #cf7d05; /* Add a background color for the columns */
+    color: white ;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  }
+  .overview-column2 h3{
+    color: white;
+  }
+  .overview-column h3{
+    color: white;
+  }
+
+  
+  .overview-column ul {
+    list-style-type: disc;
+    padding-left: 20px;
+  }
+  
+  .overview-image {
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 20px;
+  }
+  
+  .what-to-expect h1{
+    color: #3f778c;
+    margin-bottom: 5%;
+  }
+  .what-to-expect li{
+font-weight: bold;  }
+  .what-to-expect{
+    text-align: center;
+  }
+
+  .video-section h2{
+    color: #cf7d05 ;
+  }
+  .review{
+    background-color: #3f778c;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px;
+    font-weight: bold;
+  }
+  .booking h2{
+    color: #cf7d05;
+  }
+  .book-button:hover{
+    background-color: #cf7d05 !important;
+    color: white !important;
+  }
+  .Location{
+    color: #3f778c;
+    font-weight: bold;
+  }
